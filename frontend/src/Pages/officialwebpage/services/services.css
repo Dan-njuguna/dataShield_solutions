@@ -71,3 +71,86 @@
     font-weight: 300;
     font-size: 24px;
 }
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .services {
+        margin: 60px auto;
+        padding: 0 60px;
+    }
+    
+    .services img {
+        width: 45px;
+    }
+    
+    .info h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .services {
+        margin: 40px auto;
+        padding: 0 30px;
+    }
+    
+    .slider ul {
+        width: 100%;
+    }
+    
+    .slider li {
+        width: 100%;
+        padding: 15px;
+    }
+    
+    .slide {
+        padding: 30px;
+    }
+    
+    .slide img {
+        width: 60px;
+        margin-right: 8px;
+    }
+    
+    .info {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+    
+    .info h3 {
+        font-size: 18px;
+        margin-right: 8px;
+    }
+    
+    .next-btn, .back-btn {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .services {
+        margin: 30px auto;
+        padding: 0 15px;
+    }
+    
+    .slide {
+        padding: 20px;
+        border-radius: 8px;
+    }
+    
+    .slide img {
+        width: 50px;
+        margin-right: 10px;
+        border-radius: 30px;
+    }
+    
+    .info {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+    
+    .info h3 {
+        font-size: 16px;
+        margin-right: 5px;
+    }
+}

@@ -5,7 +5,7 @@ import Topnavbar from '../../components/Topnavbar';
 import './dashindex.css';
 import DSlogo from '../../img/DSlogo.png';
 //import axios from 'axios';
-import Reportspop from './DashContent/ReportsPop/Reportspop';
+//import Reportspop from './DashContent/ReportsPop/Reportspop';
 
 function Dashboard() {
   
@@ -19,7 +19,7 @@ function Dashboard() {
         <div className="cont-col-2">
           <img src={DSlogo} alt="Logo" className="logo" />
           <p>Welcome to Data Shield</p>
-          <Reportspop/>
+          {/* <Reportspop/> */}
 
          
         </div>

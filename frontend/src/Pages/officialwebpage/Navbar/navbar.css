@@ -9,6 +9,7 @@ nav{
     left:0;
     display: flex;
     justify-content: space-between;
+    align-items: center;
     z-index: 10;
 }
 .logo {
@@ -27,4 +28,51 @@ nav li {
 .dark-nav{
     background:#212EA0;
     transition: 0.5s;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .logo {
+        width: 150px;
+    }
+    
+    nav li {
+        margin: 5px 15px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+    
+    .logo {
+        width: 120px;
+        margin-bottom: 10px;
+    }
+    
+    nav li {
+        display: inline-block;
+        margin: 5px 10px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        flex-wrap: wrap;
+        padding: 8px 0;
+    }
+    
+    .logo {
+        width: 100px;
+        margin-bottom: 8px;
+    }
+    
+    nav li {
+        margin: 3px 5px;
+        font-size: 10px;
+    }
 }

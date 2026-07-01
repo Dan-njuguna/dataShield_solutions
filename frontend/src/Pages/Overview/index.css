@@ -54,3 +54,114 @@ gap: 20px;
     font-weight:100;
     margin-left: 20%;
 }
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .overview {
+        height: 90vh;
+    }
+    
+    .logo1 img {
+        width: 150px;
+    }
+    
+    .Tabs ul {
+        gap: 15px;
+    }
+    
+    .tabs-container {
+        margin-top: 40px;
+        padding: 40px 30px;
+    }
+    
+    .h1 {
+        font-size: 36px;
+        margin-left: 15%;
+    }
+}
+
+@media (max-width: 768px) {
+    .overview {
+        height: auto;
+        min-height: 80vh;
+        padding: 20px 0;
+    }
+    
+    .logo1 img {
+        width: 120px;
+    }
+    
+    .Tabs {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+    
+    .Tabs ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    
+    .Tabs ul li {
+        width: 100%;
+    }
+    
+    .tabs-container {
+        margin-top: 30px;
+        padding: 30px 20px;
+        max-width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .h1 {
+        font-size: 28px;
+        margin-left: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .overview {
+        height: auto;
+        min-height: 70vh;
+        padding: 15px 0;
+    }
+    
+    .logo1 img {
+        width: 100px;
+    }
+    
+    .Tabs {
+        width: 100%;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+    
+    .Tabs ul {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    
+    .Tabs ul li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .tabs-container {
+        margin-top: 20px;
+        padding: 20px 15px;
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        box-sizing: border-box;
+    }
+    
+    .h1 {
+        font-size: 20px;
+        margin-left: 0;
+        text-align: center;
+    }
+}

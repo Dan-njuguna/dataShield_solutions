@@ -14,3 +14,40 @@
     border-radius:10px;
     cursor:pointer;
 }
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .demo-cont {
+        gap: 18px;
+    }
+    
+    .demo {
+        padding: 10px 40px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .demo-cont {
+        gap: 15px;
+    }
+    
+    .demo {
+        padding: 10px 30px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .demo-cont {
+        gap: 12px;
+        padding: 0 15px;
+    }
+    
+    .demo {
+        padding: 8px 20px;
+        font-size: 12px;
+        border-radius: 6px;
+    }
+}

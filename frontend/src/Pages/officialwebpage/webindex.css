@@ -51,3 +51,35 @@ margin-right: 10%;
     align-items: center;
     font-family: serif;
 } */
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .container {
+        padding-right: 5%;
+        margin-right: 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-right: 2%;
+        margin-right: 2%;
+    }
+    
+    .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding-right: 0;
+        margin-right: 0;
+    }
+    
+    .btn {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+}
